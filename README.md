@@ -65,15 +65,15 @@ Helper classes to animate Jetpack Compose components with ease. This library mak
 
 ## 💼 Work Experience
 
+### Technical Lead (Middleware) | Resilient Innovations Pvt Ltd
+*July 2025 - Present | Gurugram, India*
+- Creating a cloud-native middleware platform that orchestrates payments
+- Transaction processing, routing, settlement, reconciliation
+
 ### Technical Lead (R&D) | Ingenico International India Pvt Ltd
-*Jun 2024 - Present | Noida, India*
+*Jun 2024 - Jun 2025 | Noida, India*
 - Creating Common Application on POS/ECR for merchants globally
 - Enhancing commerce experiences with smarter payment solutions
-
-### Tech Lead | Saro Tech Solutions Pvt Ltd
-*Sep 2023 - Jun 2024 | Gurgaon, India*
-- Worked on e-Wallet and major POS projects
-- Managed Card Management Systems including creation of personalized cards
 
 ### Sr. Software Engineer | PayU Payments Pvt. Ltd
 *Aug 2022 - Aug 2023 | Gurgaon, India*
