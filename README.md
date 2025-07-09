@@ -7,7 +7,7 @@
 
 > **"A Digital Nomad. Converting impossible to I AM Possible"**
 
-With over 7 years of experience in Android development specializing in payment solutions and NFC technology. Currently working as a **Technical Lead (R&D)** at **Ingenico International India Pvt Ltd**, enhancing commerce experiences through advanced payment solutions.
+With over 7+ years of experience in Android development specializing in payment solutions and NFC technology. Currently working as a **Technical Lead (R&D)** at **Resilient Innovations Pvt Ltd**, enhancing commerce experiences through advanced payment solutions.
 
 🌏 Based in Delhi, India. Worked across multiple countries including 🇮🇳 India, 🇦🇪 UAE, 🇦🇴 Angola, 🇵🇹 Portugal, 🇮🇪 Ireland, 🇳🇬 Nigeria, and more.
 
@@ -17,6 +17,7 @@ Experienced Technical Lead with expertise in:
 - Payment SDK Development
 - Android Development (Java/Kotlin)
 - Jetpack Compose
+- HSM Development
 - NFC & Payment Technologies
 - EMV & PCI-DSS Standards
 - Point of Sale (POS) Solutions
