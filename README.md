@@ -1,129 +1,64 @@
-# 👨‍💻 Sourabh Kaushik
-![image](https://github.com/user-attachments/assets/f747401f-aff8-43f1-b379-0c016d00bda2)
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/hero-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img src="assets/hero.svg" width="864" alt="Sourabh Kaushik, Technical Lead, payments middleware and NFC. One line runs from the antenna in a contactless card through the terminal and the middleware to the bank, and the approval comes back.">
+</picture>
 
+I’m Sourabh Kaushik, and I lead payments middleware at Resilient Innovations (BharatPe). I have about 8 years of experience across Android, POS, NFC payments and middleware. I’m based in Delhi and have worked across India, UAE, Angola, Portugal, Ireland and Nigeria.
 
+**[LinkedIn](https://www.linkedin.com/in/sourabh-kaushik/)** &nbsp;&nbsp; **[Email](mailto:hpkaushik121@gmail.com)** &nbsp;&nbsp; **[Website](https://sourabhkaushik.dev)** &nbsp;&nbsp; **[Medium](https://hpkaushik121.medium.com)**
 
-## 🚀 About Me
+## [ISO8583Studio](https://github.com/hpkaushik121/Iso8583studio)
 
-> **"A Digital Nomad. Converting impossible to I AM Possible"**
+My open-source, cross-platform tool for testing, simulating and developing with ISO 8583 financial messages.
 
-With over 7+ years of experience in Android development specializing in payment solutions and NFC technology. Currently working as a **Technical Lead (R&D)** at **Resilient Innovations Pvt Ltd**, enhancing commerce experiences through advanced payment solutions.
+<a href="https://github.com/hpkaushik121/Iso8583studio">
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/iso8583studio-phone.png">
+  <img src="assets/iso8583studio.png" width="864" alt="ISO8583Studio host simulator: a raw 0200 purchase request arrives, its fields are parsed, and it answers 0210 with DE 39 equal to 00, approved">
+</picture>
+</a>
 
-🌏 Based in Delhi, India. Worked across multiple countries including 🇮🇳 India, 🇦🇪 UAE, 🇦🇴 Angola, 🇵🇹 Portugal, 🇮🇪 Ireland, 🇳🇬 Nigeria, and more.
+- Simulate the card, terminal, host and HSM to test payment applications and gateways
+- Full control over ISO 8583 field definitions and values
+- Intercept and modify messages in real time between client and server
+- 77 tools, 63 of them [in the browser](https://iso8583.studio/tools/app)
 
-### 👔 Professional Summary
+## Experience
 
-Experienced Technical Lead with expertise in:
-- Payment SDK Development
-- Android Development (Java/Kotlin)
-- Jetpack Compose
-- HSM Development
-- NFC & Payment Technologies
-- EMV & PCI-DSS Standards
-- Point of Sale (POS) Solutions
-- Kotlin Multiplatform (KMP/KMM)
+**Technical Lead (Middleware)**, Resilient Innovations (BharatPe)<br>
+<sub>Jul 2025 to present, Gurugram</sub><br>
+Creating a cloud-native middleware platform that orchestrates payments: transaction processing, routing, settlement and reconciliation.
 
-## 🛠️ Tech Stack
+**Technical Lead (R&D)**, Ingenico International India<br>
+<sub>Jun 2024 to Jun 2025, Noida</sub><br>
+Created a Common Application on POS/ECR for merchants globally.
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android" />
-  <img src="https://img.shields.io/badge/Kotlin-0095D5?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" />
-  <img src="https://img.shields.io/badge/KMM-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="KMM" />
-  <img src="https://img.shields.io/badge/NFC-000000?style=for-the-badge&logo=android&logoColor=white" alt="NFC" />
-  <img src="https://img.shields.io/badge/MVVM-0078D7?style=for-the-badge&logo=android&logoColor=white" alt="MVVM" />
-  <img src="https://img.shields.io/badge/MVC-0078D7?style=for-the-badge&logo=android&logoColor=white" alt="MVC" />
-  <img src="https://img.shields.io/badge/ISO8583-FF6C37?style=for-the-badge&logoColor=white" alt="ISO8583" />
-  <img src="https://img.shields.io/badge/EMV-6DB33F?style=for-the-badge&logoColor=white" alt="EMV" />
-</p>
+**Sr. Software Engineer**, PayU Payments<br>
+<sub>Aug 2022 to Aug 2023, Gurgaon</sub><br>
+Contributed to PayU’s suite of Android SDKs, including VSC and Checkout Pro.
 
-## 🏆 Achievements
+**Asst. Manager, IT**, NowNow Digital Payment Systems<br>
+<sub>Sep 2021 to Jul 2022, Angola, Nigeria, Dubai</sub><br>
+Provided technical guidance on POS solutions to major banks and retailers, and worked on payment applications for P2P money transfers and NFC payments.
 
-- **First in APAC** to develop NFC Based P2P Payment System
-- **AIR 7** at Smart India Hackathon (SIH) with ISRO (Indian Space Research Organisation)
-- Created open-source SDKs used by major FinTech companies
+**Sr. Software Engineer**, Saro Tech Solutions<br>
+<sub>Jun 2017 to Aug 2021, Delhi</sub><br>
+Developed the NowNow P2P money transfer and payment app with NFC, and agent banking solutions using mPOS terminals and mobile apps.
 
-## 🔭 Open Source Projects
+## What I work with
 
-### [ISO8583Studio](https://github.com/hpkaushik121/Iso8583studio)
-ISO8583Studio is a modern, cross-platform tool designed for financial message testing, simulation, and development. It provides a comprehensive environment for working with ISO8583 financial transaction messages.
+- **Card:** NFC, EMV
+- **Terminal:** POS, mPOS, payment SDKs
+- **Middleware:** ISO 8583, HSM development, PCI-DSS, routing, settlement
+- **Android:** Kotlin, Java, Jetpack Compose, Kotlin Multiplatform
 
-**Key Features:**
-- Easily simulate financial hosts to test payment applications and gateways
-- Full control over ISO8583 field definitions and values
-- Intercept and modify messages in real-time between client and server
-- Cross-platform compatibility
+## Recognition and education
 
-### [Android Animatables](https://github.com/hpkaushik121/Android_Animatable)
-Helper classes to animate Jetpack Compose components with ease. This library makes complex animations in Compose simple and intuitive.
+- **All India Rank 7**, Smart India Hackathon, with ISRO (Indian Space Research Organisation)
+- B.Tech in Electronics & Communication Engineering, Guru Gobind Singh Indraprastha University, Delhi, 2015 to 2019
 
-**Key Features:**
-- Simplified animation APIs for Jetpack Compose
-- Pre-built animation templates
-- Custom animation transitions
-- Supports various animation types (fade, slide, scale, etc.)
+> Converting impossible to **I AM Possible**
 
-## 💼 Work Experience
-
-### Technical Lead (Middleware) | Resilient Innovations Pvt Ltd
-*July 2025 - Present | Gurugram, India*
-- Creating a cloud-native middleware platform that orchestrates payments
-- Transaction processing, routing, settlement, reconciliation
-
-### Technical Lead (R&D) | Ingenico International India Pvt Ltd
-*Jun 2024 - Jun 2025 | Noida, India*
-- Creating Common Application on POS/ECR for merchants globally
-- Enhancing commerce experiences with smarter payment solutions
-
-### Sr. Software Engineer | PayU Payments Pvt. Ltd
-*Aug 2022 - Aug 2023 | Gurgaon, India*
-- Contributed to PayU's suite of Android SDKs (VSC, Checkout Pro, etc.)
-- Collaborated with product teams, merchants, and payment gateways
-
-### Asst. Manager - IT | NowNow Digital Payment Systems
-*Sep 2021 - Jul 2022 | Angola → Nigeria → Dubai*
-- Provided technical guidance on POS solutions to major banks and retailers
-- Worked on payment applications for P2P money transfers and NFC payments
-
-### Sr. Software Engineer | Saro Tech Solutions Pvt Ltd
-*Jun 2017 - Aug 2021 | Delhi, India*
-- Developed NowNow P2P money transfer and payment application with NFC capabilities
-- Created agent banking solutions using mPOS terminals and mobile apps
-
-## 📚 Education
-
-### B.Tech in Electronics & Communication Engineering
-*Guru Gobind Singh Indraprastha University | 2015 - 2019 | Delhi, India*
-
-## 📫 Connect With Me
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/sourabh-kaushik/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://hpkaushik121.medium.com" target="_blank">
-    <img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" />
-  </a>
-  <a href="https://github.com/hpkaushik121" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://stackoverflow.com/users/8040930/sourabh" target="_blank">
-    <img src="https://img.shields.io/badge/Stack_Overflow-FE7A16?style=for-the-badge&logo=stack-overflow&logoColor=white" alt="Stack Overflow" />
-  </a>
-</p>
-
-## 📱 Contact
-
-- **Email**: [hpkaushik121@gmail.com](mailto:hpkaushik121@gmail.com)
-- **Website**: [https://sourabhkaushik.dev](https://sourabhkaushik.dev)
-
----
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=hpkaushik121&style=flat-square&color=blue" alt="Profile views" />
-</div>
-
-<div align="center">
-  <p>Coder by Day. Gamer by night. And a Full-time Overthinker 💭</p>
-</div>
+<sub>Coder by day. Gamer by night. And a full-time overthinker.</sub>
