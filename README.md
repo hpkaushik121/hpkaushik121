@@ -1,5 +1,4 @@
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-phone-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/hero-phone.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
   <img src="assets/hero.svg" width="864" alt="Sourabh Kaushik, Technical Lead, payments middleware and NFC. One line runs from the antenna in a contactless card through the terminal and the middleware to the bank, and the approval comes back.">
